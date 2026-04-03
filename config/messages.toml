@@ -1,0 +1,8 @@
+[templates]
+backend = "你好，我对贵司的{job_title}岗位很感兴趣。我目前主要使用{skills}，希望进一步了解岗位职责和团队情况。"
+followup = "补充说明：我目前期望工作城市为{expected_city}，期望薪资范围为{expected_salary}。"
+
+[faq]
+"你的工作年限" = "我目前有 {years_of_experience} 年相关经验，主要方向是 {skills}。"
+"到岗时间" = "如果流程顺利，我预计 {notice_period} 可以到岗。"
+"期望薪资" = "我当前的期望薪资范围是 {expected_salary}。"

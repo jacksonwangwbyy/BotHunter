@@ -1,0 +1,9 @@
+keywords = ["python", "backend", "后端"]
+exclude_keywords = ["outsourcing", "sales", "纯前端"]
+cities = ["上海", "杭州", "远程"]
+salary_min_k = 15
+salary_max_k = 40
+experience_levels = ["3-5年", "5-10年", "不限"]
+education_levels = ["本科", "硕士", "不限"]
+company_blacklist = []
+max_actions_per_run = 20

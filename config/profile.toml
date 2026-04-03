@@ -1,0 +1,9 @@
+name = "王冰岩"
+title = "后端开发工程师"
+years_of_experience = 3
+skills = ["Python", "Java", "SQL", "Automation"]
+expected_city = "上海"
+expected_salary = "18k-22k"
+education = "本科"
+notice_period = "两周内"
+summary = "请在这里填写你的求职简介，后续消息模板会引用这些信息。"
