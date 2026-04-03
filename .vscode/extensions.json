@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "charliermarsh.ruff",
+    "vscjava.vscode-java-pack",
+    "eamodio.gitlens",
+    "SonarSource.sonarlint-vscode"
+  ]
+}
